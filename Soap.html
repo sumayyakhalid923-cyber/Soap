@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PureGlow Soaps</title>
+  <link rel="stylesheet" href="Soap.css">
+</head>
+<!-- Scroll to Top Button -->
+<button id="scrollTopBtn" title="Go to top">↑</button>
+
+<body>
+  
+ <video id="bg-video" autoplay muted loop playsinline webkit-playsinline poster="images/img2.jpg">
+    <!-- default src will be swapped by JS based on screen (see script.js) -->
+    <source src="videos/bg1.mp4" type="video/mp4">
+    <!-- fallback for very old browsers -->
+    <img src="images/img2.jpg" alt="Background image">
+  </video>
+
+  <!-- Optional soft overlay so text is readable -->
+  <div class="video-overlay" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  
+  <!--
+  this nav bar is not in use i just want you to show the previous version
+  
+  [<header class="navbar">
+    <div class="logo">🌸 PureGlow</div>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>] -->
+  
+  <!--nav bar-->
+  <nav class="navbar">
+  <div class="nav-brand">PureGlow</div>
+        <div class="cart">
+    🛍️ <span id="cart-count">0</span>
+  </div>
+  <button class="hamburger" id="hamburger">☰</button>
+  <div class="nav-links" id="nav-links">
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#about">About</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#tips">Tips</a>
+    <a href="#contact">Contact</a>
+    <button id="theme-toggle" class="theme-toggle">🌙</button>
+  </div>
+
+</nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero hidden">
+    <div class="hero-text">
+      <h1>Handmade Soaps for a Natural Glow</h1>
+      <p>Crafted with botanicals, oils, and kindness — gentle on your skin & the Earth.</p>
+      <a href="#shop" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section id="shop" class="shop hidden">
+    <h2>Our Bestsellers</h2>
+    <div class="product-grid">
+      
+
+<div class=" product product-card" data-name="Vanilla Bliss" data-desc="A gentle vanilla soap with natural oils." data-price="$8">
+ <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlVC9BJrPPDnFRlSVXNLFuO50o3uPyCxKeyRwJYBJEaDAAq4AmW_Pqq3sh&s=10" alt="vanilla bliss">
+  <h3>Vanilla Bliss</h3>
+  <p>$8</p>
+  <button class="quick-view-btn">Quick View</button>
+</div>
+
+<!-- Quick View Modal -->
+<div id="productModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <img id="modalImg" src="" alt="">
+    <h3 id="modalName"></h3>
+    <p id="modalDesc"></p>
+    <p id="modalPrice"></p>
+    <button>Add to Cart</button>
+  </div>
+</div>
+
+
+<!-- Example product card -->
+<div class=" product product-card" data-name="Aleovera Fresh" data-desc="A soothing aloe vera soap that hydrates and refreshes the skin.
+">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHwZNXVs-3pFryGe9QBZnjOwTElMpnp0brbjdws5YRlJ1AhUsbC6Ddd6I&s=10" alt="Aloe Vera Fresh">
+  <h3>Aleovera Fresh</h3>
+  <p>$8</p>
+  <button class="quick-view-btn">Quick View</button>
+</div>
+
+<!-- Quick View Modal -->
+<div id="productModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <img id="modalImg" src="" alt="">
+    <h3 id="modalName"></h3>
+    <p id="modalDesc"></p>
+    <p id="modalPrice"></p>
+    <button>Add to Cart</button>
+  </div>
+</div>
+
+
+
+
+
+
+<!-- Example product card -->
+<div class="product product-card" data-name="Charcoal Detox" data-desc="A purifying charcoal soap that deeply cleanses and removes impurities.
+" data-price="$8">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYxoGC6h4yzGK6FvDtZ3S2LRk_J6PpT45YZfWqmcFjs6_095VHlNQayW_d&s=10" alt="Charcoal Detox">
+  <h3>Charcoal detox</h3>
+  <p>$8</p>
+  <button class="quick-view-btn">Quick View</button>
+</div>
+
+<!-- Quick View Modal -->
+<div id="productModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <img id="modalImg" src="" alt="">
+    <h3 id="modalName"></h3>
+    <p id="modalDesc"></p>
+    <p id="modalPrice"></p>
+    <button>Add to Cart</button>
+  </div>
+</div>
+      
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about hidden">
+    <h2>Our Story</h2>
+    <p>We believe skincare should be honest, gentle, and sustainable. Each bar is handmade in small batches with love.</p>
+    <ul>
+      <li>🌱 Plant-based & eco-friendly</li>
+      <li>🐰 Cruelty-free</li>
+      <li>📦 Compostable packaging</li>
+      <li>💧 Dermatologist-loved</li>
+    </ul>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="testimonials hidden">
+    <h2>Loved by Customers</h2>
+    <div id="testimonial-container"></div>
+    <div id="slider-dots"></div>
+  </section>
+
+  <!-- Tip of the Day -->
+  <section id="tips" class="tips hidden">
+    <h2>Soap Tip of the Day</h2>
+    <p id="tip-text"></p>
+    <button id="new-tip">New Tip</button>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact hidden">
+    <h2>Get in Touch</h2>
+    <form id="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+      <p id="form-msg"></p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© <span id="year"></span> PureGlow. Crafted with 💚</p>
+    <div class="socials">
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+      <a href="#">Facebook</a>
+    </div>
+  </footer>
+
+  <script src="Soap.js"></script>
+</body>
+</html>
